@@ -1,0 +1,10 @@
+name: 의견이나 기타 문의
+description: 있으면 좋을 기능, 궁금한 점 등
+body:
+  - type: textarea
+    id: detail
+    attributes:
+      label: 내용
+      description: 남긴 글은 누구나 볼 수 있습니다. 개인정보는 적지 마세요.
+    validations:
+      required: true

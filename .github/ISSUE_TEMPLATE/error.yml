@@ -1,0 +1,45 @@
+name: 틀린 내용 알려주기
+description: 가격, 기본 사양, 옵션, 부대비용, 화면 오류
+title: "[차종] "
+body:
+  - type: markdown
+    attributes:
+      value: 남긴 글은 누구나 볼 수 있습니다. 이름, 전화번호 같은 개인정보는 적지 마세요.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 어떤 내용이 틀렸나요?
+      options:
+        - 가격
+        - 기본 사양이나 옵션
+        - 옵션끼리의 조건(함께 선택, 선택 불가 등)
+        - 예상 부대비용
+        - 차급, 인승, 연료 등 분류
+        - 화면이나 기능 오류
+        - 기타
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: 차종
+      placeholder: 예) 기아 쏘렌토
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 무엇이 어떻게 다른가요?
+      description: 맞는 내용과 확인한 곳(공식 가격표, 견적서 등)을 함께 적어 주시면 빨리 고칠 수 있습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: picked
+    attributes:
+      label: 고른 옵션
+      description: 옵션 조합 문제라면 고른 트림과 옵션을 적어 주세요. 사이트의 공유하기에서 복사해 붙여도 됩니다.
+  - type: input
+    id: page
+    attributes:
+      label: 페이지 주소
+      description: 주소창의 주소를 붙여 주세요. 고른 옵션도 주소에 들어 있습니다.
