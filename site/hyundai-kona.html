@@ -43,18 +43,19 @@
  <div id="must" class="scroll-mt-20"></div>
  <section id="want" class="wantbox scroll-mt-20"></section>
  <div id="cap" class="mt-6 flex flex-wrap items-end justify-between gap-4 border-t border-line pb-4 pt-6">
-  <div><h2 class="text-xl font-bold">패키지별 구성</h2>
-   <dl class="mt-2 flex flex-wrap gap-x-6 gap-y-2 text-sub">
-    <div class="flex items-center gap-2"><dt class="h-4 w-6 border border-line bg-inc"></dt><dd>기본 포함</dd></div>
-    <div class="flex items-center gap-2"><dt class="h-4 w-6 border border-line bg-inclow"></dt><dd>기본 포함, 낮은 사양</dd></div>
-    <div class="flex items-center gap-2"><dt>선택 시 <b class="font-semibold text-pick">○○</b></dt><dd>패키지를 고르면 이렇게 바뀜</dd></div>
-    <div class="flex items-center gap-2"><dt><span class="underline decoration-sub/60 underline-offset-4">옵션 이름</span> 선택 시</dt><dd>그 옵션을 골라야 함, 누르면 이동</dd></div>
-    <div class="flex items-center gap-2"><dt class="h-4 w-6 border border-pick bg-pickbg"></dt><dd>고른 뒤 바뀐 품목</dd></div>
-    <div class="flex items-center gap-2"><dt class="autobg h-4 w-6"></dt><dd>꼭 필요한 기능 때문에 자동으로 선택된 옵션. 누르면 직접 고른 것으로 바뀜</dd></div>
-    <div class="flex items-center gap-2"><dt class="info pointer-events-none"><i class="!ml-0">?</i></dt><dd>품목 이름이나 칸을 누르면 설명</dd></div>
+  <div class="w-full"><h2 class="text-xl font-bold">패키지별 구성</h2>
+   <dl class="legend">
+    <div><dt><span class="sw bg-inc"></span></dt><dd>기본 포함</dd></div>
+    <div><dt><span class="sw bg-inclow"></span></dt><dd>기본 포함, 낮은 사양</dd></div>
+    <div><dt><span class="sw !border-pick bg-pickbg"></span></dt><dd>고른 뒤 바뀐 품목</dd></div>
+    <div><dt><span class="autobg sw"></span></dt><dd>꼭 필요한 기능에 맞춰 자동 선택됨. 누르면 직접 선택으로 바뀜</dd></div>
+    <div><dt>선택 시 <b class="font-semibold text-pick">○○</b></dt><dd>패키지를 고르면 ○○로 바뀜</dd></div>
+    <div><dt><span class="underline decoration-sub/60 underline-offset-4">옵션 이름</span> 선택 시</dt><dd>그 옵션도 골라야 함. 옵션 이름을 누르면 이동</dd></div>
+    <div><dt><span class="info pointer-events-none"><i class="!ml-0">?</i></span></dt><dd>품목 이름이나 칸을 누르면 설명</dd></div>
    </dl></div>
   <input type="search" id="q" placeholder="품목 검색 (예: 통풍, 주차)" aria-label="품목 검색" class="search sm:w-80">
  </div>
+ <section id="trims" class="trims" hidden></section>
  <p id="hint" class="mb-3 text-sub" hidden></p>
  <div id="map"></div>
  <section id="spec" class="mt-12 scroll-mt-28" hidden></section>
